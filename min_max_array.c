@@ -3,7 +3,7 @@
 
 int main(){
     int n, a[100], min, max;
-    printf("Enter number of values in the array(<100): ");
+    printf("Enter number of values in the array(1-100): ");
     scanf("%d", &n);
 
     for(int i = 0; i < n; i++){
