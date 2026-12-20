@@ -13,6 +13,11 @@ int main(){
         printf("Error! please enter a valid positive integer.\n");
         return 1;
     }
+
+    if(n > 20){
+        printf("Enter the n value in between 0 and 20.\n");
+        return 1;
+    }
     //for loop to multiply numbers from 1 to n.
     for (i = 1;i <= n;i++){
         factorial *= i;
