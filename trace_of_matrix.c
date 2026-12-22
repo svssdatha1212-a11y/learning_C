@@ -8,6 +8,11 @@ int main(){
     printf("Enter order of square matrix: ");
     scanf("%d", &n);
 
+    if (n < 1 || n > 10){
+        printf("Invalid order.");
+        return 0;                  // ends the program here
+    }
+
     printf("Enter matrix elements:\n");
     for (i = 0; i < n; i++){
         for (j = 0; j < n; j++){
