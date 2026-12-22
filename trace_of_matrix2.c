@@ -9,7 +9,7 @@ int main(){
 
     if (n < 1 || n > 10){
         printf("Invalid order.");
-        return 0;                  // ends the program here
+        return 1;                  // ends the program here
     }
 
     printf("Enter matrix elements:\n");
