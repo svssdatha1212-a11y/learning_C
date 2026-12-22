@@ -1,0 +1,29 @@
+//C program to calculate the trace of a matrix rather than using i == j.
+#include <stdio.h>
+int main(){
+    int n, i, j, trace = 0;
+    int m[10][10];
+
+    printf("Enter order of square matrix: ");
+    scanf("%d", &n);
+
+    if (n < 1 || n > 10){
+        printf("Invalid order.");
+        return 0;                  // ends the program here
+    }
+
+    printf("Enter matrix elements:\n");
+    for (i = 0; i < n; i++){
+        for (j = 0; j < n; j++){
+            scanf("%d", &m[i][j]);
+        }
+    }    
+
+    for (i = 0; i < n; i++){
+        trace += m[i][i];      // add diagonal elements
+    }
+
+    printf("Trace = %d", trace);
+    
+    return 0;
+}
