@@ -28,7 +28,7 @@ int main(){
         }
     }
 
-    printf("Sprted array: ");
+    printf("Sorted array(ascending): ");
     for(i = 0; i < n; i++){
         printf("%d ", a[i]);
     }
