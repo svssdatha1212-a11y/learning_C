@@ -30,7 +30,7 @@ int main(){
         a[min] = temp;
     }
 
-    printf("Sorted array: ");
+    printf("Sorted array(ascending): ");
     for(i = 0; i < n; i++){
         printf("%d ", a[i]);
     }
